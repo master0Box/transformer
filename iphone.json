@@ -62,7 +62,7 @@
         "type": "logical",
         "mode": "and",
         "rules": [
-          { "query_type": ["A", "AAAA"] },
+          { "query_type": ["A"] },
           { "rule_set": "geosite-geolocation-!cn", "invert": true }
         ],
         "action": "evaluate",
