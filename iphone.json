@@ -58,10 +58,19 @@
         ],
         "server": "localdns"
       },
-      { "rule_set": ["fakeipfilter-cn", "geosite-cn", "geosite-private"], "server": "localdns" },
       { "rule_set": "fakeipfilter-!cn", "server": "proxydns" },
-      { "type": "logical", "mode": "and", "rules": [{"query_type": ["A", "AAAA"]},{"rule_set": "geosite-geolocation-!cn",
-        "invert": true}], "action": "evaluate", "server": "proxydns", "client_subnet": "223.5.5.0/24","timeout": "1.5s" },
+      {
+        "type": "logical",
+        "mode": "and",
+        "rules": [
+          { "query_type": ["A", "AAAA"] },
+          { "rule_set": "geosite-geolocation-!cn", "invert": true }
+        ],
+        "action": "evaluate",
+        "server": "proxydns",
+        "client_subnet": "223.5.5.0/24",
+        "timeout": "1.5s"
+      },
       { "match_response": true, "rule_set": "geoip-cn", "server": "localdns" },
       { "query_type": ["A"], "server": "fakeip", "rewrite_ttl": 1 }
     ],
