@@ -127,6 +127,7 @@
 "route": {
     "final": "🐠 漏网之鱼",
     "default_domain_resolver": "localdns",
+    "auto_detect_interface": true,
     "default_http_client": "rule-set-download",
     "rules": [
       { "type": "logical", "mode": "or", "rules": [{"domain_suffix": "push.apple.com"}, {"rule_set": "geoip-telegram"}], "invert": true, "action": "sniff", "sniffer": ["http", "tls", "stun", "quic", "dns"], "timeout": "100ms" },
