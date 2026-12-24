@@ -41,7 +41,7 @@
       }
     ],
     "rules": [
-      { "query_type": ["HTTPS", "SVCB"], "action": "predefined" },
+      { "query_type": ["HTTPS", "SVCB"], "action": "reject" },
       { "clash_mode": "Direct", "server": "localdns" },
       { "clash_mode": "Global", "server": "proxydns" },
       { "rule_set": "geosite-category-ads-all", "action": "reject" },  
