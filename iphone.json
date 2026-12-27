@@ -83,7 +83,7 @@
     {
       "type": "tun",
       "tag": "tun-in",
-      "address": "172.19.0.1/30",
+      "address": "198.18.0.1/30",
       "mtu": 1280,
       "auto_route": true,
       "route_exclude_address": [
