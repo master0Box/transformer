@@ -121,7 +121,7 @@
   ],
 "outbounds": [
     { "tag": "🐸 手动切换", "type": "selector", "outbounds": ["🇺🇸 美国 Zx"] },
-    { "tag": "🇺🇸 美国 Zx", "type": "selector", "outbounds": [] },
+    { "tag": "🇺🇸 美国 Zx", "type": "urltest", "outbounds": [], "url": "https://www.google.com/generate_204", "interval": "10m", "tolerance": 50 },
     { "tag": "♻️ 自动选择", "type": "urltest", "outbounds": [], "url": "https://www.google.com/generate_204", "interval": "30m", "tolerance": 50 },
     { "tag": "🚀 节点选择", "type": "selector", "outbounds": ["🐸 手动切换", "♻️ 自动选择", "🎯 全球直连"] },
     { "tag": "🤖 OpenAI", "type": "selector", "outbounds": ["🚀 节点选择", "♻️ 自动选择"] },
